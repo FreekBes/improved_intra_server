@@ -31,7 +31,7 @@ def options_section_save(section:str):
 		if section == 'campus':
 			return { 'type': 'error', 'message': 'There are no custom settings available for the logged in user\'s campus at this time' }, 400
 		else:
-			return { 'type': 'error', 'message': f"Section '{section}' is not a valid options section" }, 400
+			return { 'type': 'error', 'message': 'The provided section is not a valid options section' }, 400
 
 	# Validate and save form
 	if form.validate():
